@@ -57,7 +57,15 @@ npm ci
 cd src && node build.mjs
 ```
 
-Yedek arşivlerden internetsiz kurulum için Release sayfasındaki açıklamaya bakın. Derleme tarihi dosyaya yazıldığı için yeni çıktı bayt düzeyinde aynı olmaz.
+İnternetsiz kurulum için Releases bölümündeki `bagimliliklar-v1.0.0.zip` dosyasını depo kökünde `vendor/` klasörüne açın:
+
+```sh
+for f in vendor/*.tgz; do npm cache add "$f"; done
+npm ci --offline --omit=dev
+npm run build
+```
+
+esbuild ikilisi yedekte yalnız Linux x64, Windows x64 ve macOS arm64 için vardır; komutlar Linux x64 üzerinde denendi. Derleme tarihi dosyaya yazıldığı için yeni çıktı bayt düzeyinde aynı olmaz.
 
 ## Testler
 

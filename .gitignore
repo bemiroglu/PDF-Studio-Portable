@@ -4,3 +4,4 @@ test/out/
 test/*.png
 test/results*.json
 __pycache__/
+vendor/
