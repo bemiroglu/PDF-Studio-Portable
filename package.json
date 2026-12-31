@@ -1,11 +1,7 @@
 {
-  "name": "ps",
+  "name": "pdf-studio-portable",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -19,7 +15,13 @@
     "fflate": "^0.8.4",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
-    "playwright": "^1.66.1",
     "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  },
+  "private": true,
+  "scripts": {
+    "build": "cd src && node build.mjs"
   }
 }
