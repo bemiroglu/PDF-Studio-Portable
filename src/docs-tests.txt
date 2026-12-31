@@ -1,0 +1,50 @@
+Ortam: Linux (Ubuntu 24.04) · Chromium 159.0.8154.112 (Playwright, başsız) · file:// · tarayıcı bağlamı çevrimdışı · tarih 2026-12-29
+Yöntem: arayüz üzerinden otomatik adımlar; çıktılar pypdf, qpdf, pdftotext, pdftoppm ve Tesseract ile bağımsız denetlendi. Test belgeleri yapaydır.
+
+PASS · Açılış: çevrimdışı hazır ve modül SHA-256 doğrulaması
+PASS · 3 PDF birleştirme + sıralama + export yeniden açma
+PASS · Sürükle-bırak ile sayfa sıralama
+PASS · Araya ekleme, ayıklama, son sayfa silme, undo/redo
+PASS · Önceden döndürülmüş sayfa + kullanıcı dönüşü
+PASS · CropBox korunması ve ek kırpma
+PASS · A4 + yatay + boş özel boyut karışık boyut korunur; blank ekleme
+PASS · Metin/şekil ekleme: Türkçe Unicode ve döndürülmüş sayfada konum
+PASS · Seç aracı: öğe taşıma, boyutlandırma, silme
+PASS · Filigran, sayfa numarası, Bates, metadata
+PASS · Görsel açma (JPEG/PNG), görsel ekleme
+PASS · Bölme (tek tek / her N) ZIP
+PASS · PDF→PNG/JPEG ve TXT
+PASS · Sıkıştırma: kayıpsız ve raster, boyut ölçümü
+PASS · Ölçü değiştirme ve N-up (vektör korunur)
+PASS · Harmanlama ve ters sıra
+PASS · Arama ve metin katmanı
+PASS · Form doldurma + form/yer imi kaybı uyarısı + özgün koruma
+PASS · Ek dosya ekleme/çıkarma ve yer imi yazma
+PASS · Şifreli PDF: yanlış/doğru parola; AES-256 çıktı
+PASS · Hatalı PDF ve sahte dosya güvenli hata verir
+PASS · Güvenli redaksiyon: metin/bayt/nesne geri alınamıyor
+PASS · Proje dışa/içe aktarma
+PASS · 150 sayfalık belge: açma, küçük resim tembel yükleme, export
+PASS · OCR Türkçe+İngilizce, aranabilir PDF, TXT/TSV/hOCR
+PASS · OCR: döndürülmüş tarama ve aranabilir katman
+PASS · OCR: metin katmanlı sayfa atlanır
+PASS · OCR iptali ve ardından yeniden çalıştırma
+PASS · Yazdırma önizlemesi
+PASS · İmza çizimi
+PASS · Tam çevrimdışı HTML oluştur: kullanıcı verisi yok, temiz profilde çalışır
+PASS · Yardım, modül yöneticisi, tema, dil, dar ekran
+PASS · Ağ: dış istek sayısı 0
+PASS · Yakalanmamış hata / CSP ihlali yok
+PASS · Kısıtlı PDF: yanlış sahip parolası reddedilir, doğrusu açar
+PASS · AES-128 ve RC4-128 şifreli PDF açma
+PASS · Dijital imza izi: dışa aktarım öncesi uyarı
+PASS · Dönüşüm matrisi bırakan içerikte öğe konumu
+PASS · Döndürülmüş sayfada metin katmanı hizası
+PASS · Redaksiyon: döndürülmüş + kırpılmış sayfada doğru alan kapanır
+
+NOT TESTED · Google Chrome ve Microsoft Edge (markalı sürümler)
+NOT TESTED · Firefox
+NOT TESTED · Safari
+NOT TESTED · Windows ve macOS; gerçek fareyle elle kullanım
+NOT TESTED · Kâğıda yazdırma, tam ekran, 500 MB'a yakın dosyalar, gerçek fotoğraf/tarama kalitesi
+UYGULANAMAZ · Modül kurulum kesintisi (modül kurma özelliği yok)

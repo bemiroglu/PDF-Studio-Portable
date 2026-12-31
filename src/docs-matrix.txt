@@ -1,0 +1,23 @@
+VAR
+- PDF/JPEG/PNG/WebP/GIF/BMP açma (görseller PDF sayfasına çevrilir), çoklu seçim, sürükle-bırak, sonradan ekleme
+- Küçük resim ızgara/liste, zoom, sığdır, tam ekran, metin seçme, arama, belge analizi
+- Birleştir, sil, çoğalt, sırala, taşı, döndür, ters çevir, desteleri harmanla, boş sayfa / PDF / görsel araya ekle
+- Böl (her sayfa, N sayfa, aralık grupları, seçili gruplar) ve ZIP
+- Kırpma, sayfa ölçüsü, kenar boşluğu, ölçekle-ortala, N-up, yazdırma önizlemesi
+- Metin, görsel, görsel imza, dikdörtgen, elips, çizgi, serbest çizim, vurgu; taşı/boyutlandır/katman
+- Filigran, damga, sayfa numarası, Bates, üstbilgi/altbilgi
+- Metadata, AcroForm doldurma/düzleştirme, ek çıkarma/ekleme, tek düzeyli yer imi yazma
+- PDF→PNG/JPEG/TXT, kayıpsız yeniden yazım, raster sıkıştırma
+- OCR (tur, eng, tur+eng), TXT/TSV/hOCR, görünmez metin katmanlı aranabilir PDF
+- Parolayla şifreli PDF açma, AES-256 parola koyma
+- Raster tabanlı güvenli redaksiyon, hasarlı PDF için görüntü olarak kurtarma
+- Geri al/yinele, .psproj proje, tam çevrimdışı HTML kopyası
+
+YOK / SINIR
+- İnternetten modül kurma/güncelleme ve modül paketi içe aktarma (tüm modüller zaten gömülü)
+- Belge karşılaştırma, çok düzeyli yer imi düzenleyici, OCR otomatik yön algılama
+- Mevcut PDF metnini düzenleme; Office dönüşümü; dijital imzalama veya imza doğrulama; PDF/A doğrulaması
+- XFA formlar. Sayfalar birleştirilince form, yer imi ve ekler özgün yapıda korunmaz (işlem öncesi uyarılır)
+- İngilizce arayüz yalnız menü ve temel düğmeleri kapsar; diyaloglar Türkçedir
+- Kırpma ve kaplama sansür DEĞİLDİR. Görsel imza kriptografik imza değildir.
+- Eklenen metin DejaVu Sans ile yazılır; bu fontta olmayan yazı sistemleri (ör. CJK) desteklenmez.

@@ -1,0 +1,6 @@
+Dosyayı çift tıklayın; güncel bir masaüstü tarayıcıda açılır. Kurulum, sunucu ve internet gerekmez.
+Belgeler yalnız bellekte tutulur: IndexedDB kullanılmaz, belge içeriği diske yalnız siz indirme/proje dışa aktarma yaptığınızda yazılır. Tema, dil ve OCR dili tercihi için localStorage kullanılır.
+Gerekenler: WebAssembly SIMD, Web Worker, DecompressionStream, WebCrypto.
+
+Kısayollar: Ctrl/Cmd+O aç · Ctrl/Cmd+Z geri al · Ctrl/Cmd+Shift+Z veya Ctrl+Y yinele · Ctrl/Cmd+A tüm sayfalar · Delete seçili öğe/sayfa · Ctrl/Cmd +, −, 0 zoom · ← → / PageUp PageDown sayfa · Enter (arama) sonraki, Shift+Enter önceki · Esc araçtan çık.
+Sayfa seçimi: tık, Shift+tık (aralık), Ctrl/Cmd+tık. Sıralama: küçük resimleri sürükleyin.

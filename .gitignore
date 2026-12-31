@@ -1,0 +1,6 @@
+node_modules/
+test/fx/
+test/out/
+test/*.png
+test/results*.json
+__pycache__/
