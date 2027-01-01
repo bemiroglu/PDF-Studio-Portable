@@ -1,44 +1,57 @@
 # PDF Studio Portable
 
-Kurulum, sunucu ve internet gerektirmeyen, **tek HTML dosyasından** oluşan PDF ve OCR aracı. Belgeler yalnız tarayıcınızın belleğinde işlenir; uygulama dışarıya ağ isteği yapmaz.
+**Tek bir HTML dosyasından** oluşan PDF ve OCR aracı. Kurulum, sunucu, hesap ve internet gerektirmez. Belgeler yalnız tarayıcınızda işlenir; uygulama onları hiçbir yere göndermez.
 
-## İndir ve kullan
+*English: a single-file, offline PDF toolkit with Turkish/English OCR. The interface is mainly Turkish. MIT licensed.*
 
-1. [PDF_Studio_Portable.html](PDF_Studio_Portable.html) sayfasını açın.
-2. Sağ üstteki **Download raw file** (aşağı ok) düğmesine basın.
-3. İnen dosyaya çift tıklayın.
+**[Tarayıcıda çalıştır](https://bemiroglu.github.io/PDF-Studio-Portable/)** (depo sahibi yayını açık tuttuğu sürece) · **[Dosyayı indir](PDF_Studio_Portable.html)** (açılan sayfada sağ üstteki *Download raw file* düğmesi, yaklaşık 15 MB)
 
-## Tarayıcıda çalıştır
+## Nasıl kullanılır
 
-<https://bemiroglu.github.io/PDF-Studio-Portable/>
+1. `PDF_Studio_Portable.html` dosyasını indirin.
+2. Güncel bir masaüstü tarayıcıda çift tıklayarak açın.
+3. PDF veya görsellerinizi pencereye sürükleyin.
+4. İşiniz bitince **PDF dışa aktar** düğmesine basın. Özgün dosyanız değişmez.
 
-Bu adres yalnız depo sahibi GitHub Pages yayınını açık tuttuğu sürece çalışır. Kapalıysa dosyayı indirip kullanın.
+Kısayollar ve ayrıntılar uygulamanın **Yardım** menüsündedir.
 
 ## Neler yapar
 
-- PDF ve görsel açma; birleştirme, bölme, sıralama, döndürme, kırpma, ölçekleme, N-up
-- Metin, şekil, görsel imza, filigran, sayfa numarası, Bates numarası ekleme
-- PDF → PNG/JPEG/TXT, sıkıştırma, metadata, form doldurma, ek dosyalar, yer imleri
-- Türkçe ve İngilizce OCR, aranabilir PDF
-- Parolalı PDF açma, AES-256 parola koyma, raster tabanlı güvenli redaksiyon
+| Alan | İşlevler |
+|---|---|
+| Sayfalar | Birleştirme, bölme, sıralama, döndürme, silme, kırpma, ölçekleme, N-up |
+| Ekleme | Metin, şekil, görsel imza, filigran, sayfa ve Bates numarası |
+| Dönüştürme | Görsel → PDF, PDF → PNG/JPEG/TXT, sıkıştırma |
+| OCR | Türkçe ve İngilizce, aranabilir PDF, TXT/TSV/hOCR |
+| Belge | Metadata, form doldurma, ek dosyalar, tek düzeyli yer imleri |
+| Güvenlik | Parolalı PDF açma, AES-256 parola koyma, güvenli redaksiyon |
 
-## Sınırlar
+## Bilmeniz gereken sınırlar
 
-- Test edilen ortam yalnız Linux üzerinde Chromium'dur (40 otomatik test, 29 Aralık 2026). Firefox, Safari, Edge, markalı Chrome, Windows ve macOS **test edilmemiştir**.
-- Belge karşılaştırma, OCR otomatik yön algılama, mevcut PDF metnini düzenleme, Office dönüşümü ve dijital imzalama yoktur. Yer imleri tek düzeylidir.
+- Otomatik testler yalnız Linux üzerinde Chromium'da yapıldı (40 test). Firefox, Safari, Edge, markalı Chrome, Windows ve macOS test sonuçları yoktur.
+- Belge karşılaştırma, OCR'de otomatik yön algılama, mevcut PDF metnini düzenleme, Office dönüşümü ve dijital imzalama yoktur.
 - İngilizce arayüz yalnız menüleri ve temel düğmeleri kapsar.
-- Güvenli redaksiyon bütün sayfaları görüntüye çevirir. Kırpma ve kaplama sansür **değildir**.
+- Güvenli redaksiyon bütün sayfaları görüntüye çevirir. Kırpma ve üstünü kapatma sansür **değildir**.
+- Farklı belgeleri birleştirince form alanları, yer imleri ve ekler korunmayabilir.
 - `.psproj` proje dosyası kaynak belgelerin tamamını şifresiz saklar.
 
 Gereken tarayıcı özellikleri: WebAssembly SIMD, Web Worker, DecompressionStream, WebCrypto.
 
-## Bağımlılıklar
+## Proje durumu
 
-Bütün kütüphaneler, yazı tipi ve OCR dil verileri HTML dosyasının içindedir; çalışırken başka dosya gerekmez. Sürümler ve lisanslar: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+Sürüm 1.0.0 tamamlanmış haliyle paylaşılmaktadır. **Düzenli bakım, hata düzeltme veya destek planlanmamaktadır.** Geliştirmek isterseniz depoyu forklayın.
 
-Paketlerin asıl arşivleri (npm `.tgz`), yeniden derleme için yedek olarak [Releases](../../releases) bölümünde tutulabilir. Bunlar depo geçmişine eklenmez.
+## Lisans ve kaynak gösterme
 
-## Depo düzeni
+Bu projenin kodu [MIT lisanslıdır](LICENSE): ücretsiz ve sınırsız kullanabilir, değiştirebilir, forklayabilir, dağıtabilir ve ticari amaçla kullanabilirsiniz. **Tek koşul**, kopyalarda telif satırı ile lisans metninin korunmasıdır. Yazılım hiçbir garanti verilmeden sunulur.
+
+Yayın, ders veya başka bir çalışmada yararlanırsanız ayrıca kaynak göstermeniz rica olunur (GitHub'daki *Cite this repository* düğmesi veya aşağıdaki satır):
+
+> bemiroglu. (2027). *PDF Studio Portable* (Sürüm 1.0.0) [Bilgisayar yazılımı]. https://github.com/bemiroglu/PDF-Studio-Portable
+
+HTML dosyasının içindeki kütüphaneler, yazı tipi ve OCR dil verileri **kendi lisanslarına** tabidir: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
+## Geliştiriciler için
 
 | Yol | İçerik |
 |---|---|
@@ -48,16 +61,18 @@ Paketlerin asıl arşivleri (npm `.tgz`), yeniden derleme için yedek olarak [Re
 | `test/` | Kabul testleri |
 | `package.json`, `package-lock.json` | Sabit sürümlü bağımlılıklar |
 
-## Yeniden derleme
+### Derleme
 
-Node.js 22 ile:
+Node.js 22 ile, depo kökünde:
 
 ```sh
 npm ci
-cd src && node build.mjs
+npm run build
 ```
 
-İnternetsiz kurulum için Releases bölümündeki `bagimliliklar-v1.0.0.zip` dosyasını depo kökünde `vendor/` klasörüne açın:
+Derleme tarihi dosyaya yazıldığı için çıktı bayt düzeyinde aynı olmaz.
+
+Releases bölümünde `bagimliliklar-v1.0.0.zip` yedeği yayımlanmışsa, npm kayıt sunucusu olmadan da kurulabilir. Zip'i `vendor/` klasörüne açın:
 
 ```sh
 for f in vendor/*.tgz; do npm cache add "$f"; done
@@ -65,17 +80,13 @@ npm ci --offline --omit=dev
 npm run build
 ```
 
-esbuild ikilisi yedekte yalnız Linux x64, Windows x64 ve macOS arm64 için vardır; komutlar Linux x64 üzerinde denendi. Derleme tarihi dosyaya yazıldığı için yeni çıktı bayt düzeyinde aynı olmaz.
+Yedekteki esbuild ikilisi yalnız Linux x64, Windows x64 ve macOS arm64 içindir; adımlar Linux x64 üzerinde denendi.
 
-## Testler
+### Testler
 
-Gerekenler: Python 3, `playwright` (Chromium ile), `pypdf`, `reportlab`, `Pillow`, `qpdf`, `poppler-utils`, `tesseract`.
+Python 3, `playwright` (Chromium ile), `pypdf`, `reportlab`, `Pillow`, `qpdf`, `poppler-utils` ve `tesseract` gerekir. Önce `npm ci` çalıştırın.
 
 ```sh
 python3 test/fx.py && python3 test/fx2.py
 python3 test/t.py && python3 test/t_extra.py
 ```
-
-## Lisans
-
-Bu projenin kendi koduna henüz açık kaynak lisansı eklenmemiştir; tüm hakları depo sahibine aittir. Üçüncü taraf bileşenler kendi lisanslarına tabidir.

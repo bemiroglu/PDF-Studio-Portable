@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "PDF Studio Portable"
+message: "Bu yazılımı kullanırsanız lütfen aşağıdaki biçimde kaynak gösterin."
+type: software
+authors:
+  - name: "bemiroglu"
+version: "1.0.0"
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/bemiroglu/PDF-Studio-Portable"
+url: "https://bemiroglu.github.io/PDF-Studio-Portable/"

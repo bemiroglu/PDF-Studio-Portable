@@ -43,6 +43,7 @@ for (const p of pkgs) {
 }
 for (const f of fs.readdirSync(path.join(NM, 'pdfjs-dist/wasm')).filter(f => /^LICENSE/.test(f) && !/QUICKJS/.test(f))) licenses.push({ name: 'PDF.js wasm: ' + f, text: rd('pdfjs-dist/wasm/' + f).toString() });
 for (const d of ['standard_fonts', 'cmaps', 'iccs']) for (const f of fs.readdirSync(path.join(NM, 'pdfjs-dist', d)).filter(f => /^LICENSE/.test(f))) licenses.push({ name: `PDF.js ${d}: ${f}`, text: rd(`pdfjs-dist/${d}/${f}`).toString() });
+licenses.unshift({ name: 'PDF Studio Portable (bu uygulama) — MIT', text: fs.readFileSync('../LICENSE', 'utf8') });
 const doc = f => fs.readFileSync('docs-' + f + '.txt', 'utf8');
 const json = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const csp = `default-src 'none'; script-src ${scripts.map(s => `'sha256-${crypto.createHash('sha256').update(s.text).digest('base64')}'`).join(' ')} 'wasm-unsafe-eval' blob:; worker-src blob:; child-src blob:; style-src 'unsafe-inline'; img-src blob: data:; font-src blob: data:; connect-src blob: data:; base-uri 'none'; form-action 'none'`;
@@ -54,6 +55,8 @@ const make = () => `<!DOCTYPE html>
 <meta http-equiv="Content-Security-Policy" content="${csp}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta name="author" content="bemiroglu">
+<meta name="copyright" content="(c) 2026-2027 bemiroglu, MIT License, https://github.com/bemiroglu/PDF-Studio-Portable">
 <title>PDF Studio Portable</title>
 <style>${fs.readFileSync('style.css', 'utf8')}</style>
 </head>
